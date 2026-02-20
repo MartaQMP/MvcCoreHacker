@@ -3,6 +3,17 @@
 }
 
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <form method="post" action="https://localhost:7251/Tienda/Productos">
+        <label class="form-label"></label>
+        <input class="form-control" type="hidden" name="direccion" />
+        <br />
+        <button class="btn btn-light"></button>
+        <br />
+        <input type="hidden" name="producto" value="Tesla 40.000€" />
+        <input type="hidden" name="producto" value="Audi 60.000€" />
+        <input type="hidden" name="producto" value="Cupra 35.000€" />
+        <input type="hidden" name="producto" value="Alfa Romeo 45.000€" />
+        <button class="btn btn-danger">Jugar</button>
+    </form>
+    <img  src="~/images/shield.png" style="width:300px"/>
 </div>
